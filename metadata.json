@@ -1,0 +1,6 @@
+{
+  "name": "KNS Web Design — Master Copy 4",
+  "description": "Knoxville Neighborhood Services Master Copy 4 responsive 4-screen 3D flip web template with Home, Services, Photo Gallery, and Free Quote tabs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,677 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 17832 >>
+stream
+0.043 0.165 0.102 rg
+32.00 726.00 m 580.00 726.00 l 583.31 726.00 586.00 728.69 586.00 732.00 c 586.00 766.00 l 586.00 769.31 583.31 772.00 580.00 772.00 c 32.00 772.00 l 28.69 772.00 26.00 769.31 26.00 766.00 c 26.00 732.00 l 26.00 728.69 28.69 726.00 32.00 726.00 c h f
+1.000 1.000 1.000 rg
+BT /F2 14.60 Tf 39.00 752.00 Td (Knoxville Neighborhood Services -- Master Copy 4.1) Tj ET
+0.655 0.953 0.816 rg
+BT /F1 7.70 Tf 39.00 735.00 Td (Universal AI Website Blueprint: 4-Screen Digital Business Card \(Any Industry -- Desktop, Tablet, iPhone & Android Verified\)) Tj ET
+0.831 0.686 0.216 rg
+472.00 744.00 m 570.00 744.00 l 572.21 744.00 574.00 745.79 574.00 748.00 c 574.00 760.00 l 574.00 762.21 572.21 764.00 570.00 764.00 c 472.00 764.00 l 469.79 764.00 468.00 762.21 468.00 760.00 c 468.00 748.00 l 468.00 745.79 469.79 744.00 472.00 744.00 c h f
+0.067 0.094 0.153 rg
+BT /F2 7.50 Tf 471.01 751.00 Td (MASTER COPY 4.1 FINAL) Tj ET
+0.925 0.992 0.961 rg
+0.525 0.937 0.675 RG 0.75 w
+31.00 654.00 m 581.00 654.00 l 583.76 654.00 586.00 656.24 586.00 659.00 c 586.00 714.00 l 586.00 716.76 583.76 719.00 581.00 719.00 c 31.00 719.00 l 28.24 719.00 26.00 716.76 26.00 714.00 c 26.00 659.00 l 26.00 656.24 28.24 654.00 31.00 654.00 c h B
+0.024 0.373 0.275 rg
+BT /F2 7.80 Tf 36.00 707.00 Td (HOW TO BUILD A WEBSITE FOR ANY NEW CUSTOMER IN GOOGLE AI STUDIO \(ANY INDUSTRY / SERVICE CATEGORY\)) Tj ET
+0.024 0.306 0.231 rg
+BT /F2 7.10 Tf 36.00 695.00 Td (1. New Customer From Card + Photos:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.10 Tf 169.99 695.00 Td ( Upload this PDF + client business card \(front, optional back\) + 3-25 photos, then paste Prompt 1 \(Page 3\). AI Studio) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.10 Tf 36.00 686.10 Td (auto-extracts their colors, services, contact info, map area, and SEO.) Tj ET
+0.024 0.306 0.231 rg
+BT /F2 7.10 Tf 36.00 676.00 Td (2. Save Master HTML:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.10 Tf 118.17 676.00 Td ( Download index.html as Master_Copy_4.1_Template.html for instant 10-second client swaps with Prompt 2.) Tj ET
+0.024 0.306 0.231 rg
+BT /F2 7.10 Tf 36.00 665.90 Td (3. Upgrade Older KNS Sites:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.10 Tf 138.56 665.90 Td ( Upload any existing KNS index.html and paste Prompt 3 \(Page 3\) to apply all verified 4.1 updates.) Tj ET
+1.000 1.000 1.000 rg
+0.796 0.835 0.882 RG 0.75 w
+31.00 416.00 m 581.00 416.00 l 583.76 416.00 586.00 418.24 586.00 421.00 c 586.00 642.00 l 586.00 644.76 583.76 647.00 581.00 647.00 c 31.00 647.00 l 28.24 647.00 26.00 644.76 26.00 642.00 c 26.00 421.00 l 26.00 418.24 28.24 416.00 31.00 416.00 c h B
+0.043 0.165 0.102 rg
+BT /F2 8.20 Tf 36.00 635.00 Td (EXACT DESIGN SYSTEM, VIEWPORT MODES, UNIVERSAL BRAND PALETTE & TYPOGRAPHY) Tj ET
+0.059 0.420 0.243 rg
+36.00 623.50 3.20 3.20 re f
+0.067 0.094 0.153 rg
+BT /F2 7.10 Tf 44.50 622.00 Td (Single Self-Contained File:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.10 Tf 144.02 622.00 Td ( Build the entire website inside ONE clean index.html \(inline CSS & vanilla JS, zero React/Tailwind/external frameworks\) so every) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.10 Tf 44.50 612.85 Td (customer website is 1 portable file.) Tj ET
+0.059 0.420 0.243 rg
+36.00 603.00 3.20 3.20 re f
+0.067 0.094 0.153 rg
+BT /F2 7.10 Tf 44.50 601.50 Td (Universal Industry-Agnostic Brand Colors & NO GLOW:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.10 Tf 241.28 601.50 Td ( Automatically sample --green \(Primary Call Strip\), --acc \(Hover/Active Accent & Dots\), and --action) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.10 Tf 44.50 592.35 Td (\(Quote Action Circles\) directly from the customer's business card \(e.g. Plumbing Blue, Roofing Crimson, Salon Rose/Gold, Landscaping #0f6b3e / #22C55E) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.10 Tf 44.50 583.20 Td (reference\). Keep --back #0A0A0A, --topband #000000, --sbar #111111, divider 1px solid #333634, Call Pill #0a0703, Bottom Nav #000000, Footer #FFFFFF.) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.10 Tf 44.50 574.05 Td (Switcher pills stay solid #000 with white text & rgba\(255,255,255,0.45\) border, filling with --acc on hover. ZERO glow/pulse on call pill or nav circles.) Tj ET
+0.059 0.420 0.243 rg
+36.00 564.20 3.20 3.20 re f
+0.067 0.094 0.153 rg
+BT /F2 7.10 Tf 44.50 562.70 Td (Viewport, iPhone Swipe-to-Shrink & Android Footer Parity:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.10 Tf 256.91 562.70 Td ( Use <meta name="viewport" content="width=device-width, initial-scale=1.0" /> \(NO) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.10 Tf 44.50 553.55 Td (viewport-fit=cover and NO env\(safe-area-inset-bottom\) on .alz-footer so Android Chrome matches iPhone footer height\) plus theme-color #000000 &) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.10 Tf 44.50 544.40 Td (apple-mobile-web-app tags. Desktop, Tablet & Android lock html/body/.alz-app to 100dvh \(overflow: hidden; overflow: clip\). iPhone Safari \(html.alz-ios\) sets) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.10 Tf 44.50 535.25 Td (overflow-x: clip; overflow-y: visible; body min-height: calc\(100lvh + 40px\); and .alz-app position: sticky; top: 0; height: 100dvh so a light upward swipe shrinks Safari's) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.10 Tf 44.50 526.10 Td (bar into the compact domain pill while pinning the card full-screen.) Tj ET
+0.059 0.420 0.243 rg
+36.00 516.25 3.20 3.20 re f
+0.067 0.094 0.153 rg
+BT /F2 7.10 Tf 44.50 514.75 Td (Proportional Unit \(--px\) & Pre-Paint Device Classes:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.10 Tf 232.57 514.75 Td ( Desktop/landscape uses --px: min\(100vw / 1366, 100dvh / 768\). Mobile/portrait \(html.alz-m: H > W || W <) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.10 Tf 44.50 505.60 Td (600\) uses --px: min\(100vw / 375, 100dvh / 812\). Sync root classes before first paint: alz-ph \(phone: alz-m && W < 600\), alz-tab \(portrait tablet: alz-m && !alz-ph, or) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.10 Tf 44.50 496.45 Td (landscape tablet: W <= 1200 && W/H <= 1.55 / touch tablet W <= 1400\), and alz-ios \(/iPhone|iPod/i && alz-ph\).) Tj ET
+0.059 0.420 0.243 rg
+36.00 486.60 3.20 3.20 re f
+0.067 0.094 0.153 rg
+BT /F2 7.10 Tf 44.50 485.10 Td (Google Fonts Stack & Android Header Auto-Fit:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.10 Tf 216.32 485.10 Td ( Playfair Display \(600, 700\) for Gallery & Quote top business name header \(40px desk / 30px iPhone & tablet;) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.10 Tf 44.50 475.95 Td (Android phones html.alz-ph:not\(.alz-ios\) use clamp\(18px, 5.8vw, 24px\), text-size-adjust: 100%, and JS scrollWidth > clientWidth auto-fit so ANY business name never) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.10 Tf 44.50 466.80 Td (truncates\), Quote title & map title; Poppins \(400-700\) for call pill, nav, switcher & gallery counter; Roboto \(400, 700\) for Quote copy/hours; Roboto Condensed \(700\)) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.10 Tf 44.50 457.65 Td (for white KNS footer \(30px desk / clamp\(13px, 4.1vw, 17px\) mob\).) Tj ET
+0.898 0.906 0.922 RG 0.50 w
+36.00 436.50 m 576.00 436.50 l S
+0.294 0.333 0.388 rg
+BT /F2 6.50 Tf 36.00 425.20 Td (Ref Palette \(Swap to Card\):) Tj ET
+0.059 0.420 0.243 rg
+132.00 423.00 9.00 9.00 re f
+0.216 0.255 0.318 rg
+BT /F1 6.50 Tf 143.50 425.00 Td (Call Bar) Tj ET
+0.133 0.773 0.369 rg
+187.20 423.00 9.00 9.00 re f
+0.216 0.255 0.318 rg
+BT /F1 6.50 Tf 198.70 425.00 Td (Accent) Tj ET
+0.831 0.686 0.216 rg
+242.40 423.00 9.00 9.00 re f
+0.216 0.255 0.318 rg
+BT /F1 6.50 Tf 253.90 425.00 Td (Gold Alt) Tj ET
+0.039 0.039 0.039 rg
+297.60 423.00 9.00 9.00 re f
+0.216 0.255 0.318 rg
+BT /F1 6.50 Tf 309.10 425.00 Td (Back) Tj ET
+0.067 0.067 0.067 rg
+352.80 423.00 9.00 9.00 re f
+0.216 0.255 0.318 rg
+BT /F1 6.50 Tf 364.30 425.00 Td (Switcher) Tj ET
+0.200 0.212 0.204 rg
+408.00 423.00 9.00 9.00 re f
+0.216 0.255 0.318 rg
+BT /F1 6.50 Tf 419.50 425.00 Td (Divider) Tj ET
+0.000 0.000 0.000 rg
+463.20 423.00 9.00 9.00 re f
+0.216 0.255 0.318 rg
+BT /F1 6.50 Tf 474.70 425.00 Td (Nav) Tj ET
+1.000 1.000 1.000 rg
+0.612 0.639 0.686 RG 0.50 w
+518.40 423.00 9.00 9.00 re B
+0.216 0.255 0.318 rg
+BT /F1 6.50 Tf 529.90 425.00 Td (Footer) Tj ET
+1.000 1.000 1.000 rg
+0.796 0.835 0.882 RG 0.75 w
+31.00 244.00 m 581.00 244.00 l 583.76 244.00 586.00 246.24 586.00 249.00 c 586.00 404.00 l 586.00 406.76 583.76 409.00 581.00 409.00 c 31.00 409.00 l 28.24 409.00 26.00 406.76 26.00 404.00 c 26.00 249.00 l 26.00 246.24 28.24 244.00 31.00 244.00 c h B
+0.043 0.165 0.102 rg
+BT /F2 8.20 Tf 36.00 397.00 Td (CRITICAL: EXACT VERTICAL STACKING ORDER \(TOP TO BOTTOM ON EVERY SCREEN\)) Tj ET
+0.067 0.094 0.153 rg
+BT /F2 7.40 Tf 36.00 384.00 Td (FRONT OF CARD \(HOME SCREEN\)) Tj ET
+0.039 0.039 0.039 rg
+40.00 326.00 m 297.00 326.00 l 299.21 326.00 301.00 327.79 301.00 330.00 c 301.00 375.00 l 301.00 377.21 299.21 379.00 297.00 379.00 c 40.00 379.00 l 37.79 379.00 36.00 377.21 36.00 375.00 c 36.00 330.00 l 36.00 327.79 37.79 326.00 40.00 326.00 c h f
+1.000 1.000 1.000 rg
+BT /F2 7.40 Tf 44.00 365.00 Td (1. Full-Bleed Front Business Card \(flex: 1 1 0\)) Tj ET
+0.820 0.835 0.859 rg
+BT /F1 6.90 Tf 44.00 352.00 Td (Desktop & Mobile: object-fit: fill \(edge-to-edge card art\)) Tj ET
+0.655 0.953 0.816 rg
+BT /F1 6.90 Tf 44.00 339.00 Td (Auto-uses uploaded Front Card or brand lockup fallback) Tj ET
+0.059 0.420 0.243 rg
+40.00 302.00 m 297.00 302.00 l 299.21 302.00 301.00 303.79 301.00 306.00 c 301.00 317.00 l 301.00 319.21 299.21 321.00 297.00 321.00 c 40.00 321.00 l 37.79 321.00 36.00 319.21 36.00 317.00 c 36.00 306.00 l 36.00 303.79 37.79 302.00 40.00 302.00 c h f
+1.000 1.000 1.000 rg
+BT /F2 7.00 Tf 44.00 309.00 Td (2. Brand Call Strip: Black Pill Client Phone \(NO glow\)) Tj ET
+0.000 0.000 0.000 rg
+40.00 277.00 m 297.00 277.00 l 299.21 277.00 301.00 278.79 301.00 281.00 c 301.00 293.00 l 301.00 295.21 299.21 297.00 297.00 297.00 c 40.00 297.00 l 37.79 297.00 36.00 295.21 36.00 293.00 c 36.00 281.00 l 36.00 278.79 37.79 277.00 40.00 277.00 c h f
+1.000 1.000 1.000 rg
+BT /F2 7.00 Tf 44.00 284.00 Td (3. Bottom Nav \(94px\): Desk 730px Midpoints | Mob 2-Col) Tj ET
+1.000 1.000 1.000 rg
+0.796 0.835 0.882 RG 0.70 w
+40.00 252.00 m 297.00 252.00 l 299.21 252.00 301.00 253.79 301.00 256.00 c 301.00 268.00 l 301.00 270.21 299.21 272.00 297.00 272.00 c 40.00 272.00 l 37.79 272.00 36.00 270.21 36.00 268.00 c 36.00 256.00 l 36.00 253.79 37.79 252.00 40.00 252.00 c h B
+0.067 0.094 0.153 rg
+BT /F2 6.90 Tf 44.00 259.00 Td (4. White Footer \(30px desk / clamp 13-17px mob\): KNS ->) Tj ET
+0.067 0.094 0.153 rg
+BT /F2 7.40 Tf 311.00 384.00 Td (BACK OF CARD \(SERVICES / GALLERY / QUOTE\)) Tj ET
+0.039 0.039 0.039 rg
+315.00 344.00 m 572.00 344.00 l 574.21 344.00 576.00 345.79 576.00 348.00 c 576.00 375.00 l 576.00 377.21 574.21 379.00 572.00 379.00 c 315.00 379.00 l 312.79 379.00 311.00 377.21 311.00 375.00 c 311.00 348.00 l 311.00 345.79 312.79 344.00 315.00 344.00 c h f
+1.000 1.000 1.000 rg
+BT /F2 7.40 Tf 319.00 367.00 Td (1. Active Slide Content \(flex: 1 1 0\)) Tj ET
+0.820 0.835 0.859 rg
+BT /F1 6.80 Tf 319.00 356.00 Td (Services \(Back Card or Text Grid\) | Gallery | Quote + Map) Tj ET
+0.655 0.953 0.816 rg
+BT /F1 6.60 Tf 319.00 347.00 Td (Gallery: Desk Canvas / Tab & Mob Cover + Black Thumb Bar) Tj ET
+0.059 0.420 0.243 rg
+315.00 322.00 m 572.00 322.00 l 574.21 322.00 576.00 323.79 576.00 326.00 c 576.00 336.00 l 576.00 338.21 574.21 340.00 572.00 340.00 c 315.00 340.00 l 312.79 340.00 311.00 338.21 311.00 336.00 c 311.00 326.00 l 311.00 323.79 312.79 322.00 315.00 322.00 c h f
+1.000 1.000 1.000 rg
+BT /F2 6.90 Tf 319.00 328.00 Td (2. Brand Call Strip \(ABOVE Slide Switcher! order: 99\)) Tj ET
+0.067 0.067 0.067 rg
+315.00 299.00 m 572.00 299.00 l 574.21 299.00 576.00 300.79 576.00 303.00 c 576.00 314.00 l 576.00 316.21 574.21 318.00 572.00 318.00 c 315.00 318.00 l 312.79 318.00 311.00 316.21 311.00 314.00 c 311.00 303.00 l 311.00 300.79 312.79 299.00 315.00 299.00 c h f
+1.000 1.000 1.000 rg
+BT /F2 6.80 Tf 319.00 306.00 Td (3. Slide Switcher \(1fr auto 1fr\): [< Prev] [Slide/Dots] [Next >]) Tj ET
+0.000 0.000 0.000 rg
+315.00 276.00 m 572.00 276.00 l 574.21 276.00 576.00 277.79 576.00 280.00 c 576.00 291.00 l 576.00 293.21 574.21 295.00 572.00 295.00 c 315.00 295.00 l 312.79 295.00 311.00 293.21 311.00 291.00 c 311.00 280.00 l 311.00 277.79 312.79 276.00 315.00 276.00 c h f
+1.000 1.000 1.000 rg
+BT /F2 6.90 Tf 319.00 283.00 Td (4. Bottom Nav \(94px\): [Home] [Services] \(NO glow\)) Tj ET
+1.000 1.000 1.000 rg
+0.796 0.835 0.882 RG 0.70 w
+315.00 252.00 m 572.00 252.00 l 574.21 252.00 576.00 253.79 576.00 256.00 c 576.00 268.00 l 576.00 270.21 574.21 272.00 572.00 272.00 c 315.00 272.00 l 312.79 272.00 311.00 270.21 311.00 268.00 c 311.00 256.00 l 311.00 253.79 312.79 252.00 315.00 252.00 c h B
+0.067 0.094 0.153 rg
+BT /F2 6.90 Tf 319.00 259.00 Td (5. White Footer \(8px/10px pad, no safe-area bloat\): KNS ->) Tj ET
+1.000 1.000 1.000 rg
+0.796 0.835 0.882 RG 0.75 w
+31.00 36.00 m 581.00 36.00 l 583.76 36.00 586.00 38.24 586.00 41.00 c 586.00 232.00 l 586.00 234.76 583.76 237.00 581.00 237.00 c 31.00 237.00 l 28.24 237.00 26.00 234.76 26.00 232.00 c 26.00 41.00 l 26.00 38.24 28.24 36.00 31.00 36.00 c h B
+0.043 0.165 0.102 rg
+BT /F2 8.20 Tf 36.00 225.00 Td (3D FLIP, DEVICE-ADAPTIVE GALLERY, STAGGERED NAV & TECHNICAL RULES \(REQUIRED\)) Tj ET
+0.059 0.420 0.243 rg
+36.00 213.50 3.20 3.20 re f
+0.067 0.094 0.153 rg
+BT /F2 7.00 Tf 44.50 212.00 Td (Desktop Staggered Navigation \(730px Midpoints\) & Mobile 3-Slot / 2-Col Layout:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 330.83 212.00 Td ( Keep full-width dark backgrounds \(--sbar #111111, --nav #000000\) separated) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 44.50 202.95 Td (by a full-width 1px solid #333634 divider. On Desktop, BOTH .alz-sbar-inner and .alz-nav-inner use max-width: 730px: Top Row uses grid-template-columns: 1fr auto) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 44.50 193.90 Td (1fr \(< Prev at start, SLIDE X OF 3 / Title / dots centered, Next > at end\) and Bottom Row \(94px, NO glow\) uses padding: 0 172px with space-between so Home and) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 44.50 184.85 Td (Services sit at exact midpoints between the top row controls. On Mobile \(html.alz-m\), Top Row uses full-width 1fr auto 1fr and Bottom Row uses 2-column evenly spaced) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 44.50 175.80 Td (grid \(repeat\(2, minmax\(0,1fr\)\), 17px labels, NO glow\).) Tj ET
+0.059 0.420 0.243 rg
+36.00 166.25 3.20 3.20 re f
+0.067 0.094 0.153 rg
+BT /F2 7.00 Tf 44.50 164.75 Td (Enlarged Mobile Phone Slide Switcher \(iPhone & Android\):) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 251.81 164.75 Td ( On phones \(html.alz-ph\), Slide Switcher pill buttons are enlarged for easy thumb tapping \(min-width:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 44.50 155.70 Td (104px, height: 38px, padding: 0 15px, gap: 5px, font-size: 14px\) paired with an enlarged center slide indicator \(SLIDE X OF 3: 12px, Title: 15.5px bold, dots: 8.5px / active) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 44.50 146.65 Td (22px accent pill, gap: 4.5px\). Tablet & Desktop stay at standard sizing.) Tj ET
+0.059 0.420 0.243 rg
+36.00 137.10 3.20 3.20 re f
+0.067 0.094 0.153 rg
+BT /F2 7.00 Tf 44.50 135.60 Td (3D Flip Behavior:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 107.11 135.60 Td ( Card flips ONLY from Home / Services bottom buttons \(never tapping the Home photo\). Uses perspective\(2500px\) rotateY\(+/-90deg\) with 220ms) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 44.50 126.55 Td (ease-in + 220ms ease-out. Services from Home flips to Slide 1; Services from Gallery or Quote slides back to Slide 1.) Tj ET
+0.059 0.420 0.243 rg
+36.00 117.00 3.20 3.20 re f
+0.067 0.094 0.153 rg
+BT /F2 7.00 Tf 44.50 115.50 Td (Device-Adaptive Edge-to-Edge Gallery + Full-Width Black Thumb Bar:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 293.72 115.50 Td ( Clicking/tapping main photo advances directly to next photo \(NO lightbox, NO arrows,) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 44.50 106.45 Td (NO captions\). Desktop \(!alz-tab && !alz-ph\) renders Retina <canvas id="galleryMainCanvas"> \(dpr <= 2, N=128 strips, c=min\(1.08, 1+0.14*\(R-1\)\), p=2.0\) whenever) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 44.50 97.40 Td (boxAspect / imgAspect > 1.015 so outer edges fill smoothly with zero cropping and zero side bars. Tablet \(html.alz-tab\) uses object-fit: cover with orientation-matched) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 44.50 88.35 Td (photos \(portrait uses photo.image, landscape uses photo.desktopImage; thumbnails re-sync on resize\). Phone \(html.alz-ph\) uses native object-fit: cover. Solid #000000) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 44.50 79.30 Td (thumbnail bar sits full-width directly BELOW the photo; centers via margin: 0 auto when all fit and smoothly slides via clamped scrollTo\({ left }\) strictly on) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 44.50 70.25 Td (#galleryThumbsScroll \(never scrollIntoView\).) Tj ET
+0.059 0.420 0.243 rg
+36.00 60.70 3.20 3.20 re f
+0.067 0.094 0.153 rg
+BT /F2 7.00 Tf 44.50 59.20 Td (Zero Delay Preloading, Smart Links & Industry-Matched Static SEO:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 285.15 59.20 Td ( Mount all 4 views immediately and preload EVERY image with new Image\(\) on page open.) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 44.50 50.15 Td (Strip phones to E.164 for tel:, pre-fill mailto: subject, open Google Maps & Social in _blank, open directory footer in _self. Embed real <title>, meta description,) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 44.50 41.10 Td (OG/Twitter, industry-matched Schema.org JSON-LD, and brand PNG/SVG favicon.) Tj ET
+0.820 0.835 0.859 RG 0.60 w
+26.00 28.00 m 586.00 28.00 l S
+0.420 0.447 0.502 rg
+BT /F1 6.70 Tf 26.00 17.00 Td (Knoxville Neighborhood Services | Master Copy 4.1 Final Blueprint \(Universal Any-Industry Template -- Desktop, Tablet, iPhone & Android Verified\)) Tj ET
+0.294 0.333 0.388 rg
+BT /F2 6.80 Tf 549.40 17.00 Td (Page 1 of 3) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 15114 >>
+stream
+0.043 0.165 0.102 rg
+32.00 726.00 m 580.00 726.00 l 583.31 726.00 586.00 728.69 586.00 732.00 c 586.00 766.00 l 586.00 769.31 583.31 772.00 580.00 772.00 c 32.00 772.00 l 28.69 772.00 26.00 769.31 26.00 766.00 c 26.00 732.00 l 26.00 728.69 28.69 726.00 32.00 726.00 c h f
+1.000 1.000 1.000 rg
+BT /F2 12.40 Tf 39.00 752.00 Td (Master Copy 4.1 -- Universal Any-Industry Intake, Screen Specs & CLIENT_CONFIG) Tj ET
+0.655 0.953 0.816 rg
+BT /F1 7.70 Tf 39.00 735.00 Td (Turn Any Business Card + Customer Photos Into a Finished Website -- Regardless of Industry or Service Category) Tj ET
+0.941 0.992 0.957 rg
+0.525 0.937 0.675 RG 0.75 w
+31.00 508.00 m 581.00 508.00 l 583.76 508.00 586.00 510.24 586.00 513.00 c 586.00 714.00 l 586.00 716.76 583.76 719.00 581.00 719.00 c 31.00 719.00 l 28.24 719.00 26.00 716.76 26.00 714.00 c 26.00 513.00 l 26.00 510.24 28.24 508.00 31.00 508.00 c h B
+0.024 0.373 0.275 rg
+BT /F2 8.10 Tf 36.00 706.00 Td (UNIVERSAL ANY-INDUSTRY BUILD PROTOCOL \(WHEN GIVEN A NEW CLIENT'S BUSINESS CARD + PHOTOS\)) Tj ET
+0.020 0.588 0.412 rg
+36.00 693.50 3.20 3.20 re f
+0.067 0.094 0.153 rg
+BT /F2 7.15 Tf 44.50 692.00 Td (1. Extract All Business Data Directly From the Card:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 227.75 692.00 Td ( Read Business Name, Owner/Contact Name\(s\), Trade/Industry Category \(Landscaping, Plumbing, Roofing,) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 682.65 Td (HVAC, Electrical, Auto Detailing, Salon/Barber, Cleaning, Remodeling, Painting, Bakery/Catering, Pressure Washing, Photography, Real Estate, etc.\), Phone\(s\),) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 673.30 Td (Email, City/State/Zip Service Area, Business Hours, License/Insurance/Certifications, Social Handles, and Services/Menu items. Never invent fake credentials or) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 663.95 Td (addresses; omit optional badges/links cleanly if not provided.) Tj ET
+0.020 0.588 0.412 rg
+36.00 653.70 3.20 3.20 re f
+0.067 0.094 0.153 rg
+BT /F2 7.15 Tf 44.50 652.20 Td (2. Extract & Adapt the Brand Color System Automatically:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 250.20 652.20 Td ( Sample the customer's dominant brand color from their business card for --green \(Primary Call Strip\)) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 642.85 Td (and a bright, high-contrast brand accent for --acc and --action \(hover states, active nav/dots, Quote circular icons\). Keep dark neutral structure \(--back #0A0A0A,) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 633.50 Td (--topband #000000, --sbar #111111, --nav #000000, --pill #0a0703, Footer #FFFFFF\) and verify >= 4.5:1 contrast on white button/bar text.) Tj ET
+0.020 0.588 0.412 rg
+36.00 623.25 3.20 3.20 re f
+0.067 0.094 0.153 rg
+BT /F2 7.15 Tf 44.50 621.75 Td (3. Smart 1-Sided vs. 2-Sided Business Card Handling:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 237.10 621.75 Td ( FRONT CARD -> Always renders full-bleed \(object-fit: fill\) on Home screen \(desktop & mobile\); if only a) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 612.40 Td (logo/photo is supplied, generate a crisp dark branded Home lockup. BACK CARD PROVIDED -> Set servicesMode: "graphic" \(full-bleed desktop & mobile; center) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 603.05 Td (text neatly if generating a desktop composite\). 1-SIDED CARD \(NO BACK IMAGE\) -> Automatically switch to servicesMode: "text-grid" displaying extracted) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 593.70 Td (services bullets + 4 featured category cards using the client's photos.) Tj ET
+0.020 0.588 0.412 rg
+36.00 583.45 3.20 3.20 re f
+0.067 0.094 0.153 rg
+BT /F2 7.15 Tf 44.50 581.95 Td (4. Universal Gallery Photo Mapping \(Single or Dual Sets\):) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 250.34 581.95 Td ( Accept ANY batch of uploaded client work, project, storefront, or product photos \(3 to 25+ images\). If) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 572.60 Td (the client provides separate landscape and portrait sets, assign desktopImage and image separately; if only one set of photos is uploaded, map each photo to both) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 563.25 Td (desktopImage and image so Desktop adaptive canvas, Tablet cover, and Phone cover all work seamlessly with zero broken frames.) Tj ET
+0.020 0.588 0.412 rg
+36.00 553.00 3.20 3.20 re f
+0.067 0.094 0.153 rg
+BT /F2 7.15 Tf 44.50 551.50 Td (5. Trade-Tailored Quote/Contact Slide & Schema.org SEO:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 258.62 551.50 Td ( Adapt Slide 3 heading/CTA to the industry \("Get a Free Quote", "Request an Estimate", "Book) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 542.15 Td (an Appointment", or "Contact Us"\) while keeping the exact 3 evenly spaced circular actions \(Call, Email, Area Map -- hiding Email or Social cleanly if unavailable\).) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 532.80 Td (Match Schema.org JSON-LD @type to the business \(Plumber, Electrician, AutoRepair, BeautySalon, RoofingContractor, HomeAndConstructionBusiness,) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 523.45 Td (LocalBusiness, etc.\).) Tj ET
+1.000 1.000 1.000 rg
+0.796 0.835 0.882 RG 0.75 w
+31.00 218.00 m 581.00 218.00 l 583.76 218.00 586.00 220.24 586.00 223.00 c 586.00 495.00 l 586.00 497.76 583.76 500.00 581.00 500.00 c 31.00 500.00 l 28.24 500.00 26.00 497.76 26.00 495.00 c 26.00 223.00 l 26.00 220.24 28.24 218.00 31.00 218.00 c h B
+0.043 0.165 0.102 rg
+BT /F2 8.20 Tf 36.00 487.00 Td (SCREEN-BY-SCREEN EXACT SPECIFICATIONS \(MASTER COPY 4.1 -- DESKTOP, TABLET & MOBILE\)) Tj ET
+0.059 0.420 0.243 rg
+36.00 474.50 3.20 3.20 re f
+0.067 0.094 0.153 rg
+BT /F2 7.15 Tf 44.50 473.00 Td (Front Face -- Home:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 120.20 473.00 Td ( Renders full-bleed Front Business Card artwork with object-fit: fill inside #000 on both desktop \(homeGraphicDesktopUrl\) and mobile) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 463.65 Td (\(homeGraphicUrl; original full-bleed mobile layout, homeMobileSlices: null\). Supports optional homeOverlayLogoUrl or clean CSS fallback if no card graphic is) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 454.30 Td (supplied.) Tj ET
+0.059 0.420 0.243 rg
+36.00 444.05 3.20 3.20 re f
+0.067 0.094 0.153 rg
+BT /F2 7.15 Tf 44.50 442.55 Td (Slide 1 of 3 -- Services / Offerings \(Back of Business Card\):) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 257.79 442.55 Td ( Controlled by servicesMode \("graphic" for 2-sided cards; "text-grid" for 1-sided cards\). In) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 433.20 Td ("graphic" mode, Desktop fills edge-to-edge via servicesGraphicDesktopUrl \(object-fit: fill; text centered inside panel\) and Mobile fills edge-to-edge via) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 423.85 Td (servicesGraphicUrl \(object-fit: fill; servicesMobileSlices: null, servicesMobileSplit: null\). In "text-grid" mode, renders clean bulleted services above a 4-across) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 414.50 Td (desktop / 2x2 mobile featured photo grid.) Tj ET
+0.059 0.420 0.243 rg
+36.00 404.25 3.20 3.20 re f
+0.067 0.094 0.153 rg
+BT /F2 7.15 Tf 44.50 402.75 Td (Slide 2 of 3 -- Full-Bleed Photo Gallery \(Header + Full-Width Black Thumb Bar\):) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 333.41 402.75 Td ( Full-width top business name bar \(.alz-topband, Playfair Display 700, 40px) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 393.40 Td (desk / 30px iPhone & tablet; Android phones auto-fit via clamp\(18px, 5.8vw, 24px\) + JS scrollWidth check so no business name ever truncates\). Below header,) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 384.05 Td (.alz-gal stacks \(1\) .alz-gal-main \(flex: 1 1 0, background: #000\) with top-right 1 / X dark pill \(rgba\(0,0,0,0.68\), Poppins 13px 700\), NO side margins, NO rounded) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 374.70 Td (corners, NO captions, NO arrows, NO lightbox -- Desktop uses Retina #galleryMainCanvas adaptive horizontal fill \(zero crop, zero side bars\), Tablet \(html.alz-tab\)) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 365.35 Td (uses object-fit: cover with orientation-matched photos \(portrait photo.image / landscape photo.desktopImage\), Phone \(html.alz-ph\) uses native object-fit: cover; \(2\)) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 356.00 Td (.alz-gal-dock sits full-width directly below on solid #000000 \(border-top 1px rgba\(255,255,255,0.12\)\) with centered/clamped square thumbs \(58px desk / 52px mob,) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 346.65 Td (7px radius, 2.5px active accent border\). Click/tap main photo = next photo.) Tj ET
+0.059 0.420 0.243 rg
+36.00 336.40 3.20 3.20 re f
+0.067 0.094 0.153 rg
+BT /F2 7.15 Tf 44.50 334.90 Td (Slide 3 of 3 -- Quote / Contact & Area Map Modal:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 227.29 334.90 Td ( Full-width top business name bar. Centered on var\(--back\): Playfair Display heading \(40px/32px, e.g. "Get) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 325.55 Td (a Free Quote"\), Roboto subtitle \(19px/16px #d9d9d9\), and 3 circular action buttons \(66px desk / 50px mob\) inside uniform fixed-width slots \(.alz-action-item width:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 316.20 Td (84px desk / 72px mob; gap: 16px desk / 6px mob; nowrap labels\) so all 3 circles stay mathematically equidistant: [1] Call, [2] Email, [3] Area Map. Clicking Area Map) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 306.85 Td (opens an in-app no-API-key Google Maps modal centered on serviceAreaZip \(z=10\) with accent radius ring, Close \(X\), and "Open in Google Maps" link \(_blank\).) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 297.50 Td (Below: Hours, subtle divider, Credentials/Insured badge \(if applicable\), and optional Social circle.) Tj ET
+0.059 0.420 0.243 rg
+36.00 287.25 3.20 3.20 re f
+0.067 0.094 0.153 rg
+BT /F2 7.15 Tf 44.50 285.75 Td (Navigation, iPhone Swipe-to-Shrink & Compact White Directory Footer:) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 300.97 285.75 Td ( Desktop aligns Slide Switcher \(730px, 1fr auto 1fr\) above Bottom Nav \(730px, padding) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 276.40 Td (0 172px, 94px, NO glow\) with 1px #333634 divider. Phones \(html.alz-ph\) enlarge switcher pills \(104x38px, 14px\) + center stack \(12px count, 15.5px title, 8.5px/22px) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 267.05 Td (dots\) above 2-col Bottom Nav \(17px labels\). iPhone Safari uses sticky 100dvh + body min-height: calc\(100lvh + 40px\) for swipe-to-shrink compact bar. White #fff) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 257.70 Td (footer \(padding 8px 16px 10px desk / 8px 10px 10px mob, NO viewport-fit=cover or safe-area bloat\) links "Knoxville Neighborhood Services" + arrow to directoryUrl) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 44.50 248.35 Td (\(_self\) in Roboto Condensed 700 \(30px desk / clamp\(13px, 4.1vw, 17px\) mob\).) Tj ET
+1.000 1.000 1.000 rg
+0.796 0.835 0.882 RG 0.75 w
+31.00 36.00 m 581.00 36.00 l 583.76 36.00 586.00 38.24 586.00 41.00 c 586.00 205.00 l 586.00 207.76 583.76 210.00 581.00 210.00 c 31.00 210.00 l 28.24 210.00 26.00 207.76 26.00 205.00 c 26.00 41.00 l 26.00 38.24 28.24 36.00 31.00 36.00 c h B
+0.043 0.165 0.102 rg
+BT /F2 8.20 Tf 36.00 197.00 Td (TOP CLIENT_CONFIG BLOCK -- UNIVERSAL VARIABLE REFERENCE \(EVERY INDUSTRY\)) Tj ET
+0.898 0.906 0.922 RG 0.60 w
+304.00 46.00 m 304.00 189.00 l S
+0.067 0.094 0.153 rg
+BT /F2 7.10 Tf 36.00 181.00 Td (businessName, brandLine1/2) Tj ET
+0.294 0.333 0.388 rg
+BT /F1 7.00 Tf 172.00 181.00 Td (-- Business name & wordmark) Tj ET
+0.067 0.094 0.153 rg
+BT /F2 7.10 Tf 36.00 165.00 Td (ownerFirst, industry, schemaType) Tj ET
+0.294 0.333 0.388 rg
+BT /F1 7.00 Tf 172.00 165.00 Td (-- Trade copy & JSON-LD @type) Tj ET
+0.067 0.094 0.153 rg
+BT /F2 7.10 Tf 36.00 149.00 Td (city, tagline, badgeText) Tj ET
+0.294 0.333 0.388 rg
+BT /F1 7.00 Tf 172.00 149.00 Td (-- Service city, SEO & credentials) Tj ET
+0.067 0.094 0.153 rg
+BT /F2 7.10 Tf 36.00 133.00 Td (primaryPhone, contacts[]) Tj ET
+0.294 0.333 0.388 rg
+BT /F1 7.00 Tf 172.00 133.00 Td (-- Call pill & front card numbers) Tj ET
+0.067 0.094 0.153 rg
+BT /F2 7.10 Tf 36.00 117.00 Td (email, emailSubject) Tj ET
+0.294 0.333 0.388 rg
+BT /F1 7.00 Tf 172.00 117.00 Td (-- Quote mailto: & pre-filled subject) Tj ET
+0.067 0.094 0.153 rg
+BT /F2 7.10 Tf 36.00 101.00 Td (quoteHeading, quoteSubtitle) Tj ET
+0.294 0.333 0.388 rg
+BT /F1 7.00 Tf 172.00 101.00 Td (-- Industry CTA \(Quote/Book/Contact\)) Tj ET
+0.067 0.094 0.153 rg
+BT /F2 7.10 Tf 36.00 85.00 Td (hoursLine, sundayLine) Tj ET
+0.294 0.333 0.388 rg
+BT /F1 7.00 Tf 172.00 85.00 Td (-- Business hours lines on Slide 3) Tj ET
+0.067 0.094 0.153 rg
+BT /F2 7.10 Tf 36.00 69.00 Td (serviceAreaZip, locationUrl/Embed) Tj ET
+0.294 0.333 0.388 rg
+BT /F1 7.00 Tf 172.00 69.00 Td (-- Area Map zip, Google Maps & iframe) Tj ET
+0.067 0.094 0.153 rg
+BT /F2 7.10 Tf 36.00 53.00 Td (brandCallBarColor \(--green\)) Tj ET
+0.294 0.333 0.388 rg
+BT /F1 7.00 Tf 172.00 53.00 Td (-- Primary brand color from card) Tj ET
+0.067 0.094 0.153 rg
+BT /F2 7.10 Tf 312.00 181.00 Td (brandAccentColor \(--acc / --action\)) Tj ET
+0.294 0.333 0.388 rg
+BT /F1 7.00 Tf 454.00 181.00 Td (-- Bright accent from card) Tj ET
+0.067 0.094 0.153 rg
+BT /F2 7.10 Tf 312.00 165.00 Td (homeGraphicDesktopUrl / Url) Tj ET
+0.294 0.333 0.388 rg
+BT /F1 7.00 Tf 454.00 165.00 Td (-- Front Business Card \(desk & mob\)) Tj ET
+0.067 0.094 0.153 rg
+BT /F2 7.10 Tf 312.00 149.00 Td (homeOverlayLogoUrl / HeroImage) Tj ET
+0.294 0.333 0.388 rg
+BT /F1 7.00 Tf 454.00 149.00 Td (-- Optional emblem / CSS fallback) Tj ET
+0.067 0.094 0.153 rg
+BT /F2 7.10 Tf 312.00 133.00 Td (servicesMode) Tj ET
+0.294 0.333 0.388 rg
+BT /F1 7.00 Tf 454.00 133.00 Td (-- "graphic" \(2-sided\) or "text-grid") Tj ET
+0.067 0.094 0.153 rg
+BT /F2 7.10 Tf 312.00 117.00 Td (servicesGraphicDesktopUrl / Url) Tj ET
+0.294 0.333 0.388 rg
+BT /F1 7.00 Tf 454.00 117.00 Td (-- Back Card art \(desk & mob\)) Tj ET
+0.067 0.094 0.153 rg
+BT /F2 7.10 Tf 312.00 101.00 Td (services[] / featuredServiceCards[]) Tj ET
+0.294 0.333 0.388 rg
+BT /F1 7.00 Tf 454.00 101.00 Td (-- Bullet list & 4 featured cards) Tj ET
+0.067 0.094 0.153 rg
+BT /F2 7.10 Tf 312.00 85.00 Td (galleryPhotos[]) Tj ET
+0.294 0.333 0.388 rg
+BT /F1 7.00 Tf 454.00 85.00 Td (-- { title, desktopImage, image, alt }) Tj ET
+0.067 0.094 0.153 rg
+BT /F2 7.10 Tf 312.00 69.00 Td (facebookUrl / socialUrl) Tj ET
+0.294 0.333 0.388 rg
+BT /F1 7.00 Tf 454.00 69.00 Td (-- Optional social profile circle) Tj ET
+0.067 0.094 0.153 rg
+BT /F2 7.10 Tf 312.00 53.00 Td (directoryUrl, favicon) Tj ET
+0.294 0.333 0.388 rg
+BT /F1 7.00 Tf 454.00 53.00 Td (-- KNS directory link & brand icon) Tj ET
+0.820 0.835 0.859 RG 0.60 w
+26.00 28.00 m 586.00 28.00 l S
+0.420 0.447 0.502 rg
+BT /F1 6.70 Tf 26.00 17.00 Td (Knoxville Neighborhood Services | Master Copy 4.1 Final Blueprint \(Universal Any-Industry Template -- Desktop, Tablet, iPhone & Android Verified\)) Tj ET
+0.294 0.333 0.388 rg
+BT /F2 6.80 Tf 547.33 17.00 Td (Page 2 of 3) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 13895 >>
+stream
+0.043 0.165 0.102 rg
+32.00 726.00 m 580.00 726.00 l 583.31 726.00 586.00 728.69 586.00 732.00 c 586.00 766.00 l 586.00 769.31 583.31 772.00 580.00 772.00 c 32.00 772.00 l 28.69 772.00 26.00 769.31 26.00 766.00 c 26.00 732.00 l 26.00 728.69 28.69 726.00 32.00 726.00 c h f
+1.000 1.000 1.000 rg
+BT /F2 13.80 Tf 39.00 752.00 Td (Master Copy 4.1 -- Copy-Paste AI Studio Prompts \(Any Industry\)) Tj ET
+0.655 0.953 0.816 rg
+BT /F1 7.70 Tf 39.00 735.00 Td (Upload This PDF + Client Business Card & Photos, Then Copy-Paste the Prompt Below to Generate a Ready-to-Publish Website) Tj ET
+0.925 0.992 0.961 rg
+0.204 0.827 0.600 RG 0.90 w
+31.00 382.00 m 581.00 382.00 l 583.76 382.00 586.00 384.24 586.00 387.00 c 586.00 713.00 l 586.00 715.76 583.76 718.00 581.00 718.00 c 31.00 718.00 l 28.24 718.00 26.00 715.76 26.00 713.00 c 26.00 387.00 l 26.00 384.24 28.24 382.00 31.00 382.00 c h B
+0.024 0.373 0.275 rg
+BT /F2 8.00 Tf 36.00 705.00 Td (COPY-PASTE PROMPT 1: BUILD ANY NEW CUSTOMER WEBSITE \(UPLOAD THIS PDF + CLIENT CARD + PHOTOS\)) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 691.00 Td (Build a complete, single self-contained index.html digital business card website \(inline CSS and vanilla JS, zero external frameworks\) for this new customer using the) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 681.85 Td (attached Master Copy 4.1 Final Blueprint PDF, the attached business card photo\(s\), and the attached customer photos. This customer may be in ANY industry or service) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 672.70 Td (category.) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 661.25 Td (1. AUTO-EXTRACT FROM ATTACHED CARD & PHOTOS: Read the business name, owner/contact name\(s\), industry/service category, phone number\(s\), email,) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 652.10 Td (city/state/zip service area, hours, licenses/credentials, social handles, and full list of services directly from the uploaded business card\(s\). Sample the card's primary brand) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 642.95 Td (color for --green \(Call Strip\) and a high-contrast accent color for --acc / --action \(hover states, active indicators, Quote action circles\) while keeping the dark Master Copy) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 633.80 Td (4.1 structure \(--back #0A0A0A, --topband #000000, --sbar #111111, --nav #000000, --pill #0a0703, white #FFFFFF footer, NO glow/pulse on Call Pill or Nav circles\).) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 622.35 Td (2. VIEWPORT, iPHONE SWIPE-TO-SHRINK & ANDROID PARITY: Use viewport width=device-width, initial-scale=1.0 \(NO viewport-fit=cover and NO) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 613.20 Td (env\(safe-area-inset-bottom\) on .alz-footer so Android Chrome matches iPhone footer height\) plus theme-color #000000 & apple-mobile-web-app tags. Lock Desktop,) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 604.05 Td (Tablet & Android to 100dvh \(overflow: hidden; overflow: clip\). On iPhone Safari \(html.alz-ios\), enable swipe-to-shrink \(overflow-x: clip; overflow-y: visible; body) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 594.90 Td (min-height: calc\(100lvh + 40px\); .alz-app position: sticky; top: 0; height: 100dvh\). Use exact --px proportional scaling \(1366x768 desk/landscape; 375x812 mobile/portrait\)) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 585.75 Td (and sync alz-m, alz-ph, alz-tab \(portrait & landscape tablets\), and alz-ios before first paint.) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 574.30 Td (3. 4-SCREEN 3D FLIP ARCHITECTURE: Trigger 3D flip \(perspective 2500px, rotateY, 220ms half-turn\) ONLY from Home and Services bottom buttons. FRONT FACE) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 565.15 Td (\(Home\): full-bleed object-fit: fill Front Business Card on desktop & mobile \(or crisp brand lockup if no card image\). BACK FACE SLIDE 1 \(Services\): if a Back of Business) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 556.00 Td (Card is attached, use servicesMode: "graphic" \(full-bleed object-fit: fill desktop & mobile\); if the card is 1-sided, automatically use servicesMode: "text-grid" with the) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 546.85 Td (extracted services list + 4 featured photo cards. SLIDE 2 \(Gallery\): top business name bar \(.alz-topband, Playfair Display 700, 40px desk / 30px iPhone & tablet; Android) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 537.70 Td (phones html.alz-ph:not\(.alz-ios\) clamp\(18px, 5.8vw, 24px\) + text-size-adjust: 100% + JS scrollWidth auto-fit so the business name never truncates\) stacked above \(a\)) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 528.55 Td (unobstructed edge-to-edge main photo \(top-right 1/X dark pill, NO margins/borders/captions/arrows/lightbox, click = next photo; Desktop Retina <canvas> adaptive) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 519.40 Td (horizontal edge fill with zero crop/black bars; Tablet html.alz-tab object-fit: cover with orientation-matched photos; Phone html.alz-ph native object-fit: cover -- map) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 510.25 Td (single-set photos to both desktopImage & image\) and \(b\) full-width solid #000000 thumbnail strip directly below photo \(58px/52px square thumbs, centered when all fit,) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 501.10 Td (clamped dock-only scrollTo when overflowing\). SLIDE 3 \(Quote/Contact\): top business name bar, industry-appropriate headline \(e.g. Get a Free Quote / Request an) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 491.95 Td (Estimate / Book an Appointment\), and evenly spaced circular action buttons in equal fixed-width slots \(84px desk / 72px mob; gap 16px/6px; nowrap labels\) ordered Call,) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 482.80 Td (Email, Area Map \(opening an in-app no-API-key Google Maps radius modal centered on serviceAreaZip with Open in Google Maps link\), plus Hours, divider, Credentials) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 473.65 Td (badge \(if any\), and optional Social circle.) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 462.20 Td (4. NAVIGATION, PRELOADING & SEO: Stack Brand Call Strip \(black pill, NO glow\) ABOVE Slide Switcher, separated from Bottom Nav by 1px #333634 divider. Desktop) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 453.05 Td (uses 730px container with 1fr auto 1fr top row and padded-midpoint 2-button Bottom Nav \(94px, NO glow\); Phones \(html.alz-ph, iPhone & Android\) enlarge switcher pills) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 443.90 Td (\(104x38px, 14px\) and center slide stack \(12px count, 15.5px title, 8.5px/22px dots\) above 2-col Bottom Nav \(17px labels\). White KNS directory footer \(30px desk / clamp\(13px,) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 434.75 Td (4.1vw, 17px\) mob Roboto Condensed 700 + arrow, 8px/10px padding, _self\). Store all settings in CLIENT_CONFIG, preload all images with new Image\(\), and embed static) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.00 Tf 36.00 425.60 Td (<head> SEO, Open Graph, Twitter Card, industry-matched Schema.org JSON-LD, and brand favicon.) Tj ET
+0.024 0.306 0.231 rg
+BT /F2 7.00 Tf 36.00 414.15 Td (OPTIONAL EXTRA CLIENT NOTES \(ONLY IF NOT PRINTED ON CARD\): [Hours: ___ | Email: ___ | Service Area Zip: ___ | Directory URL:) Tj ET
+0.024 0.306 0.231 rg
+BT /F2 7.00 Tf 36.00 405.00 Td (https://knslink.com/?ref=___ | Social URL: ___]) Tj ET
+1.000 0.984 0.922 rg
+0.984 0.749 0.141 RG 0.90 w
+31.00 238.00 m 581.00 238.00 l 583.76 238.00 586.00 240.24 586.00 243.00 c 586.00 369.00 l 586.00 371.76 583.76 374.00 581.00 374.00 c 31.00 374.00 l 28.24 374.00 26.00 371.76 26.00 369.00 c 26.00 243.00 l 26.00 240.24 28.24 238.00 31.00 238.00 c h B
+0.573 0.251 0.055 rg
+BT /F2 7.90 Tf 36.00 361.00 Td (COPY-PASTE PROMPT 2: 10-SECOND CLIENT SWAP \(UPLOAD SAVED MASTER index.html + NEW CLIENT CARD & PHOTOS\)) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 36.00 347.00 Td (Keep the exact Master Copy 4.1 locked full-screen layout, --px scaling, iPhone swipe-to-shrink, Android header auto-fit & compact footer parity, 3D flip, full-bleed) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 36.00 337.60 Td (card layouts, Gallery \(Desktop Retina adaptive canvas, Tablet & Phone full-bleed cover, full-width #000000 thumb bar, click=next, NO lightbox/arrows/captions\),) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 36.00 328.20 Td (Desktop 730px staggered nav & enlarged mobile phone switcher, evenly spaced Quote actions \(Call, Email, Area Map modal\), image preloading, and white KNS footer) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 36.00 318.80 Td (completely untouched.) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 36.00 307.00 Td (Update ONLY CLIENT_CONFIG, the brand palette CSS variables \(sampled from the new customer's business card\), uploaded artwork/photos, and static <head>) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 36.00 297.60 Td (SEO/JSON-LD tags for this new customer:) Tj ET
+0.471 0.208 0.059 rg
+BT /F2 7.15 Tf 36.00 285.80 Td (- Customer, Trade & Location: [Read from attached business card -- or specify: Business Name, Owner, Industry, City & Zip, Credentials]) Tj ET
+0.471 0.208 0.059 rg
+BT /F2 7.15 Tf 36.00 274.00 Td (- Brand Colors & Directory Link: [Auto-sample from attached card -- or specify: Call Bar Hex, Accent Hex, https://knslink.com/?ref=client]) Tj ET
+0.471 0.208 0.059 rg
+BT /F2 7.15 Tf 36.00 262.20 Td (- Contact, Hours & Media: [Phone\(s\), Email, Business Hours | Attached Front Card, optional Back Card \(or switch to text-grid\), 3-25 Photos, Social) Tj ET
+0.471 0.208 0.059 rg
+BT /F2 7.15 Tf 36.00 252.80 Td (URL]) Tj ET
+0.937 0.965 1.000 rg
+0.376 0.647 0.980 RG 0.90 w
+31.00 112.00 m 581.00 112.00 l 583.76 112.00 586.00 114.24 586.00 117.00 c 586.00 225.00 l 586.00 227.76 583.76 230.00 581.00 230.00 c 31.00 230.00 l 28.24 230.00 26.00 227.76 26.00 225.00 c 26.00 117.00 l 26.00 114.24 28.24 112.00 31.00 112.00 c h B
+0.118 0.227 0.541 rg
+BT /F2 7.90 Tf 36.00 217.00 Td (COPY-PASTE PROMPT 3: UPGRADE ANY EXISTING KNS WEBSITE TO MASTER COPY 4.1) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 36.00 203.00 Td (Upgrade this existing KNS website to Master Copy 4.1 while preserving the client's existing branding, copy, and photos: \(1\) Viewport & Mobile Parity: remove) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 36.00 193.55 Td (viewport-fit=cover and footer safe-area-inset-bottom so Android & iPhone footers match; add iPhone Safari swipe-to-shrink \(html.alz-ios sticky 100dvh + body) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 36.00 184.10 Td (min-height calc\(100lvh + 40px\)\); add Android phone header auto-fit \(clamp\(18px, 5.8vw, 24px\) + text-size-adjust: 100% + JS scrollWidth check\) and responsive mobile) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 36.00 174.65 Td (footer clamp\(13px, 4.1vw, 17px\). \(2\) Gallery \(Slide 2\): Desktop Retina adaptive edge-fill canvas \(zero crop/black bars\), Tablet \(html.alz-tab\) full-bleed object-fit: cover) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 36.00 165.20 Td (with orientation-matched photos & resize thumbnail re-sync, Phone \(html.alz-ph\) native object-fit: cover, stacked above full-width solid #000000 thumbnail strip) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 36.00 155.75 Td (\(centered / clamped dock-only scrollTo; click=next, NO lightbox/arrows/captions\). \(3\) Navigation: Desktop 730px staggered midpoints \(1fr auto 1fr top row + padding 0) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 36.00 146.30 Td (172px Bottom Nav\); Mobile Phones \(html.alz-ph, both iPhone & Android\) enlarge switcher pills \(104x38px, 14px\) and center slide stack \(12px count, 15.5px title,) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 36.00 136.85 Td (8.5px/22px dots\) above 2-col Bottom Nav \(NO glow\). \(4\) Quote \(Slide 3\): evenly spaced fixed-width action slots \(84px desk / 72px mob; gap 16px/6px\) for Call, Email,) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 36.00 127.40 Td (and Area Map \(in-app no-API-key Google Maps radius modal on serviceAreaZip\). \(5\) Full-bleed Home/Services cards \(centered Desktop Services graphic or text-grid) Tj ET
+0.122 0.161 0.216 rg
+BT /F1 7.15 Tf 36.00 117.95 Td (for 1-sided cards\) + full image preloading.) Tj ET
+0.973 0.980 0.988 rg
+0.796 0.835 0.882 RG 0.75 w
+31.00 36.00 m 581.00 36.00 l 583.76 36.00 586.00 38.24 586.00 41.00 c 586.00 99.00 l 586.00 101.76 583.76 104.00 581.00 104.00 c 31.00 104.00 l 28.24 104.00 26.00 101.76 26.00 99.00 c 26.00 41.00 l 26.00 38.24 28.24 36.00 31.00 36.00 c h B
+0.043 0.165 0.102 rg
+BT /F2 7.80 Tf 36.00 92.00 Td (QUICK 6-POINT QA CHECKLIST BEFORE PUBLISHING ANY NEW CUSTOMER WEBSITE) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 7.00 Tf 36.00 77.00 Td ([ ] Desktop: Gallery fills edge-to-edge \(zero bars\), 730px nav midpoints align.) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 7.00 Tf 36.00 64.50 Td ([ ] Tablet \(Portrait & Landscape\): Gallery fills 100% edge-to-edge cleanly.) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 7.00 Tf 36.00 52.00 Td ([ ] Quote Slide: Call, Email & Area Map circles are evenly spaced & modal opens.) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 7.00 Tf 310.00 77.00 Td ([ ] iPhone Safari: Light upward swipe shrinks bar; pill buttons & dots look crisp.) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 7.00 Tf 310.00 64.50 Td ([ ] Android Chrome: Header business name never clips; white footer matches iPhone.) Tj ET
+0.200 0.255 0.333 rg
+BT /F1 7.00 Tf 310.00 52.00 Td ([ ] Smart Links: tel:, mailto:, Google Maps \(_blank\), and KNS footer \(_self\) verified.) Tj ET
+0.820 0.835 0.859 RG 0.60 w
+26.00 28.00 m 586.00 28.00 l S
+0.420 0.447 0.502 rg
+BT /F1 6.70 Tf 26.00 17.00 Td (Knoxville Neighborhood Services | Master Copy 4.1 Final Blueprint \(Universal Any-Industry Template -- Desktop, Tablet, iPhone & Android Verified\)) Tj ET
+0.294 0.333 0.388 rg
+BT /F2 6.80 Tf 547.33 17.00 Td (Page 3 of 3) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000225 00000 n 
+0000000327 00000 n 
+0000018212 00000 n 
+0000018348 00000 n 
+0000033515 00000 n 
+0000033651 00000 n 
+0000047599 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+47736
+%%EOF
