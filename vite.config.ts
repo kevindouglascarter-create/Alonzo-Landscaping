@@ -10,21 +10,38 @@ export default defineConfig(() => {
     plugins: [
       react(),
       tailwindcss(),
-      // Copies src/assets into dist/ so root-relative URLs like
-      // "/src/assets/images/..." (e.g. generate_image output) still resolve
-      // in production builds. Do not remove.
+      // Copies root assets/images (and src/assets if present) into dist/ so both
+      // direct GitHub Pages root hosting and Vite dist/ builds resolve ./assets/images/... identically.
       {
-        name: 'copy-unbundled-src-assets',
+        name: 'copy-static-assets',
         apply: 'build',
         closeBundle(error?: Error): void {
           if (error) {
             return;
           }
           const distDir = path.resolve(__dirname, 'dist');
+          if (!fs.existsSync(distDir)) {
+            return;
+          }
+          const rootAssets = path.resolve(__dirname, 'assets/images');
+          if (fs.existsSync(rootAssets)) {
+            fs.cpSync(rootAssets, path.resolve(distDir, 'assets/images'), {
+              recursive: true,
+              force: true,
+            });
+          }
           const srcAssets = path.resolve(__dirname, 'src/assets');
-          const distAssets = path.resolve(distDir, 'src/assets');
-          if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
-            fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
+          if (fs.existsSync(srcAssets)) {
+            fs.cpSync(srcAssets, path.resolve(distDir, 'src/assets'), {
+              recursive: true,
+              force: true,
+            });
+          }
+          for (const file of ['CNAME', '.nojekyll']) {
+            const srcFile = path.resolve(__dirname, file);
+            if (fs.existsSync(srcFile)) {
+              fs.copyFileSync(srcFile, path.resolve(distDir, file));
+            }
           }
         },
       },
