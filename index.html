@@ -989,16 +989,7 @@
         height: 16px;
       }
 
-      @media (hover: hover) {
-        .alz-mt-pill:hover {
-          background: var(--nav-gold);
-          border-color: var(--nav-gold);
-          color: #000000;
-        }
-      }
-
-      .alz-mt-pill.is-active,
-      .alz-mt-pill:active {
+      .alz-mt-pill.is-active {
         background: var(--nav-gold);
         border-color: var(--nav-gold);
         color: #000000;
@@ -1083,25 +1074,11 @@
         height: calc(23 * var(--px));
       }
 
-      @media (hover: hover) {
-        .alz-nav-btn:hover {
-          color: var(--nav-gold);
-        }
-
-        .alz-nav-btn:hover .alz-nav-circle {
-          background: var(--nav-gold);
-          border-color: var(--nav-gold);
-          color: #000000;
-        }
-      }
-
-      .alz-nav-btn.is-active,
-      .alz-nav-btn:active {
+      .alz-nav-btn.is-active {
         color: var(--nav-gold);
       }
 
-      .alz-nav-btn.is-active .alz-nav-circle,
-      .alz-nav-btn:active .alz-nav-circle {
+      .alz-nav-btn.is-active .alz-nav-circle {
         background: var(--nav-gold);
         border-color: var(--nav-gold);
         color: #000000;
@@ -2400,24 +2377,28 @@
 
         navHomeBtns.forEach(function (btn) {
           btn.addEventListener('click', function () {
+            if (typeof btn.blur === 'function') btn.blur();
             flipToFace(false);
           });
         });
 
         navServicesBtns.forEach(function (btn) {
           btn.addEventListener('click', function () {
+            if (typeof btn.blur === 'function') btn.blur();
             flipToFace(true, 0);
           });
         });
 
         mtGalleryBtns.forEach(function (btn) {
           btn.addEventListener('click', function () {
+            if (typeof btn.blur === 'function') btn.blur();
             flipToFace(true, 1);
           });
         });
 
         mtQuoteBtns.forEach(function (btn) {
           btn.addEventListener('click', function () {
+            if (typeof btn.blur === 'function') btn.blur();
             flipToFace(true, 2);
           });
         });
